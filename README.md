@@ -15,7 +15,7 @@ classification, deep learning, และ exploratory data analysis
 | [Dogs vs Cats](image-classification/dogs-vs-cats.ipynb) | จำแนกรูปหมาและแมว ด้วย CNN | TensorFlow/Keras |
 | [Tom vs Jerry](image-classification/tom-vs-jerry.ipynb) | จำแนกตัวการ์ตูน Tom และ Jerry | TensorFlow/Keras |
 
-### 📊 Tabular Classification
+### 📊 Classification
 
 | Notebook | Description | Tech |
 |---|---|---|
