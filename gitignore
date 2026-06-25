@@ -1,0 +1,35 @@
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Dataset files (มักใหญ่ — ไม่ commit)
+*.csv
+*.json
+*.parquet
+*.h5
+*.hdf5
+data/
+datasets/
+
+# Model artifacts (มักใหญ่ — ไม่ commit)
+*.pkl
+*.pickle
+*.joblib
+*.pt
+*.pth
+*.weights
+models/
+checkpoints/
+
+# IDE
+.vscode/
+.idea/
+.DS_Store

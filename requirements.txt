@@ -1,0 +1,11 @@
+jupyter
+notebook
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+tensorflow
+# torch              # uncomment if you use PyTorch
+# torchvision        # uncomment if you use PyTorch vision
+pillow
